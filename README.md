@@ -7,8 +7,9 @@
 > Upstream issue, pull-request and discussion links are historical references and may be unavailable.
 > Performance reports below describe the upstream authors' tests, not new results from this backup.
 >
-> **Windows x64 download:** [victory.exe](https://github.com/Crax32/VIctory-NVIDIA-backup/releases/latest/download/victory.exe)
-> · [Release notes and SHA-256](https://github.com/Crax32/VIctory-NVIDIA-backup/releases/latest)
+> **Get the source:** [Download ZIP](https://github.com/Crax32/VIctory-NVIDIA-backup/archive/refs/heads/main.zip)
+> · [Build instructions](#building-the-source-snapshot)
+> A prebuilt executable is not currently published in this backup.
 
 > **Reporting a problem?** Please attach **both** logs from the run that went
 > wrong. Without them we can only guess. Paste `%LOCALAPPDATA%` into the address
@@ -56,14 +57,7 @@
 
 ## Quick start: how to run it
 
-**The easy way: one file, nothing to build**
-
-1. Download `victory.exe` from the
-   [latest release](https://github.com/Crax32/VIctory-NVIDIA-backup/releases/latest).
-2. Put it into the folder of **your own dump** of the title's Xbox Series
-   build v1.0.2.1, next to `game_scarlett_master.exe`.
-3. Double-click it. Windows may say the publisher is unknown (the file is not
-   signed): "More info", then "Run anyway".
+**This backup currently provides source code.** Download the [source ZIP](https://github.com/Crax32/VIctory-NVIDIA-backup/archive/refs/heads/main.zip) or clone the repository, then follow [Building the source snapshot](#building-the-source-snapshot). A prebuilt executable is not currently available from this backup.
 
 Every setting of the in-game **F1** menu, what it does and what it costs, is explained in
 [The F1 menu: every setting explained](#the-f1-menu-every-setting-explained).
@@ -106,8 +100,7 @@ bindings file keeps the gamepad pictures.
   `cache-pareto` unless `VICTORY_CACHE_DIR` is set. GPU drivers and third-party
   SDKs manage their own internal caches separately.
 - You need Windows 10 or 11, 32 GB of RAM or more, an SSD and an NVIDIA
-  GeForce RTX card with a recent driver. This repository and its releases
-  contain no game files.
+  GeForce RTX card with a recent driver. This source snapshot contains no game files.
 - **The first start of each new version makes every shader first.** A new
   `victory.exe`, with DLSS frame generation on, runs at about 14 fps on its first
   start and normally from then on. So the first start translates and builds
@@ -244,7 +237,7 @@ In F1, **CONTROLS** selects Auto, Keyboard, Gamepad, or DualSense (Native). Save
     aiming disabled, the existing **F1 > MOUSE AND KEYBOARD** mode uses the
     custom keys and sensitivity in `bindings.ini`.
 
-**Building it yourself instead**
+### Building the source snapshot
 
 Install [Rust](https://rustup.rs) and the
 [Visual Studio Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/)

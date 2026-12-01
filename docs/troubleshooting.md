@@ -2,7 +2,7 @@
 
 The questions asked most often in the issues, with the answers given there.
 Before opening a new issue, update to the
-[latest release](https://github.com/Crax32/VIctory-NVIDIA-backup/releases/latest)
+[source snapshot](https://github.com/Crax32/VIctory-NVIDIA-backup/archive/refs/heads/main.zip)
 and look for your error below. Many crashes reported on older releases are
 already fixed.
 
