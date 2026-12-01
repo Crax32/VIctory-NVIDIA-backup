@@ -1,5 +1,15 @@
 # VIctory on NVIDIA
 
+> **About this backup:** This repository preserves the upstream VIctory-NVIDIA
+> source snapshot `b97efa7676fd67da32f7a4e55cf846034b6c117c` from 1 December 2026.
+> The original authorship, licenses and documented exceptions are retained.
+> Runtime source is unchanged; download and clone instructions below point to this copy.
+> Upstream issue, pull-request and discussion links are historical references and may be unavailable.
+> Performance reports below describe the upstream authors' tests, not new results from this backup.
+>
+> **Windows x64 download:** [victory.exe](https://github.com/Crax32/VIctory-NVIDIA-backup/releases/latest/download/victory.exe)
+> · [Release notes and SHA-256](https://github.com/Crax32/VIctory-NVIDIA-backup/releases/latest)
+
 > **Reporting a problem?** Please attach **both** logs from the run that went
 > wrong. Without them we can only guess. Paste `%LOCALAPPDATA%` into the address
 > bar of File Explorer for the default paths below. With `VICTORY_HOME` set,
@@ -49,7 +59,7 @@
 **The easy way: one file, nothing to build**
 
 1. Download `victory.exe` from the
-   [latest release](https://github.com/trustno1-coder/VIctory-NVIDIA/releases/latest).
+   [latest release](https://github.com/Crax32/VIctory-NVIDIA-backup/releases/latest).
 2. Put it into the folder of **your own dump** of the title's Xbox Series
    build v1.0.2.1, next to `game_scarlett_master.exe`.
 3. Double-click it. Windows may say the publisher is unknown (the file is not
@@ -241,7 +251,7 @@ Install [Rust](https://rustup.rs) and the
 with "Desktop development with C++", then in PowerShell:
 
 ```powershell
-git clone https://github.com/trustno1-coder/VIctory-NVIDIA
+git clone https://github.com/Crax32/VIctory-NVIDIA-backup.git VIctory-NVIDIA
 cd VIctory-NVIDIA
 .\Get-NVIDIA-DLSS.cmd
 powershell -ExecutionPolicy Bypass -File scripts\play-nvidia.ps1 -Exe 'D:\Games\MyDump\game_scarlett_master.exe'
@@ -2102,7 +2112,7 @@ and later have this feature. GeForce GTX 10 series cards lack it even with the
 Agility SDK installed.
 
 ```powershell
-git clone https://github.com/trustno1-coder/VIctory-NVIDIA
+git clone https://github.com/Crax32/VIctory-NVIDIA-backup.git VIctory-NVIDIA
 cd VIctory-NVIDIA
 copy victory.example.toml victory.toml      # then set game_dir to your dump's folder, outside this one
 .\Get-NVIDIA-DLSS.cmd                        # once: NVIDIA's DLSS and frame generation files, about 70 MB
